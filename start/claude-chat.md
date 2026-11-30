@@ -1,4 +1,4 @@
-The project is in the zip I uploaded. Mark the report "Partial check": you can't see live settings or anything missing from the zip. Run the check below on this project.
+The project is in the zip file or GitHub repository I added. If you can't read its files, say so and ask me to upload it as a zip instead. Mark the report "Partial check": you can't see live settings or anything missing from the zip. Run the check below on this project.
 
 # Open Door Check
 

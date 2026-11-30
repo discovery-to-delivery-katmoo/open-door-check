@@ -43,7 +43,17 @@ Before you start: the check only reads your project. In Lovable, Bolt and Cursor
 
 ### Claude
 
-The Claude chat at claude.ai or in the Claude app. It works for an app made with any tool, because you upload your project as a zip file. It's a partial check, though: Claude sees only the files you give it, not your live settings.
+The Claude chat at claude.ai or in the Claude app. It works for an app made with any tool: you give Claude your project from GitHub or as a zip file. It's a partial check, though: Claude sees only the files you give it, not your live settings.
+
+**From GitHub (easiest, if your project is on GitHub).** Lovable and Bolt can each connect a project to GitHub with their GitHub button; you'll need a free GitHub account.
+
+1. In Claude, go to **Customize**, then **Connectors**, select **GitHub Integration** and click **Connect**. You only do this once.
+2. Start a new chat. Click the **+** at the lower left of the message box, choose **Add from GitHub**, pick your project and click **Add repository**.
+3. Open the [Claude instructions](https://raw.githubusercontent.com/discovery-to-delivery-katmoo/open-door-check/main/start/claude-chat.md), copy all of it, paste it into the message box, and press **Enter**.
+
+Claude reads the latest version of your project each time. If Claude says it can't see your project's files, use a zip instead.
+
+**As a zip file (for GitLab, Bitbucket, or a project with no online copy).**
 
 1. In Claude, open **Settings**, then **Capabilities**, and switch on code execution and file creation. Claude needs this to open zip files.
 2. Download your project as a zip file:
