@@ -11,7 +11,7 @@ Built with Lovable? Your database is Supabase (Lovable calls it Lovable Cloud), 
 ## What you need
 
 - **An app you've already built**, or started building. The check reads your app's project, so it comes after building, not before.
-- **One of these AI tools:** Lovable, Bolt, Cursor, Claude or Claude Code. Other AI tools haven't been tested. How to use each one is below.
+- **An AI tool to run it in:** usually the builder you made your app with, such as Lovable, Bolt, Cursor or any other builder with a chat. Claude and Claude Code work too. How to use each one is below.
 
 ## How to use it
 
@@ -41,11 +41,21 @@ Before you start: the check only reads your project. In Lovable, Bolt and Cursor
 3. Before you type anything, click the mode menu at the top of the chat (it usually says **Agent**) and choose **Ask**. Do this in a new chat rather than switching halfway through one, because Cursor doesn't always pick up a change of mode mid-chat.
 4. Open the [Cursor instructions](https://raw.githubusercontent.com/discovery-to-delivery-katmoo/open-door-check/main/start/cursor.md), copy all of it, paste it into the chat and press **Enter**.
 
+### Any other builder
+
+Most AI app builders, such as Replit, v0, Windsurf or Base44, have a chat that can see your project. You can run Open Door Check there.
+
+1. Open your project in your builder.
+2. If its chat has a mode that only plans, asks or discusses, switch to it. If you can't find one, carry on: Open Door Check tells the builder not to change anything, and to stop and ask you if it could.
+3. Open the [instructions](https://raw.githubusercontent.com/discovery-to-delivery-katmoo/open-door-check/main/start/other.md), copy all of it, paste it into your builder's chat and press **Enter**.
+
+These builders haven't been tested. If yours can't see your project's files, use the Claude chat instead.
+
 ### Claude
 
-The Claude chat at claude.ai or in the Claude app. Use it if you built your app with a tool not listed above, by hand, or with a developer. It's a partial check, though: Claude sees only the files you give it, not your live settings.
+The Claude chat at claude.ai or in the Claude app. Use it only if your builder has no chat that can see your project, or a developer built your app. It's a partial check, though: Claude sees only the files you give it, not your live settings.
 
-**Why you have to connect your project first.** In Lovable, Bolt and Cursor, Open Door Check runs inside the tool that already has your project open. The Claude chat can't see inside those tools, so you have to give it your project. There are two ways:
+**Why you have to connect your project first.** In your builder, Open Door Check runs where your project already is. The Claude chat is separate and can't see inside your builder, so you have to give it your project. There are two ways:
 
 - **Link it from GitHub (best).** GitHub is a free website that keeps a copy of your project's code. Once your project is on GitHub, Claude reads it straight from there, so it always sees your latest version.
 - **Upload a zip file.** A zip is one file holding a copy of your project. Use it if your project isn't on GitHub, for example if it's on GitLab or Bitbucket, which Claude can't link to. A zip doesn't update, so make a fresh one each time.
