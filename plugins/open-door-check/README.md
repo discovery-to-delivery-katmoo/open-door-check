@@ -17,6 +17,8 @@ Built with Lovable? Your database is Supabase (Lovable calls it Lovable Cloud), 
 
 You don't need to install anything. You copy one page of instructions and paste it into one of the tools below.
 
+**What you paste:** just the instructions, a page of plain text. Each tool's section below has the link to it. There's nothing else to add, and nothing to upload, except in the Claude chat (see its section).
+
 Before you start: the check only reads your project. In Lovable, Bolt and Cursor it runs in the mode that can only chat, not change anything. If it finds itself in a mode that could change your app, it stops and asks you to switch.
 
 ### Lovable
