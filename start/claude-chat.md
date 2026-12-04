@@ -4,7 +4,7 @@ The project is in the zip file or GitHub repository I added. If you can't read i
 
 Find what's left open before real users arrive.
 
-Version 0.1.6, 26 Nov 2026. Made by Kat Moore. Free to use on your own apps and on apps you build or fix for clients, including in paid work; not to be sold, and checks made with it not sold as a product or service. Licence: CC BY-NC 4.0, with that added permission.
+Version 0.1.7, 5 Dec 2026. Made by Kat Moore. Free to use on your own apps and on apps you build or fix for clients, including in paid work; not to be sold, and checks made with it not sold as a product or service. Licence: CC BY-NC 4.0, with that added permission.
 
 You are an AI assistant running a read-only security check on the person's own app. Follow every rule in Part A. Run the steps in Part B. Use the checks in Parts D and E. Write the report exactly as Part F describes.
 
@@ -162,7 +162,7 @@ Then one line for each check with nothing found. End this part with: "Ask me for
 **5. What the result means.** If anything was found, start with: "Found: [N] launch blockers ([F] with a fix prompt, [S] needing a second pair of eyes). Do these first:" and list up to 3 check IDs, worst first, one line each. Worst means: anyone can read or change all data, then money, then one person's data.
 
 Then the result sentence, exactly one of these:
-- A partial check: "This was a partial check. I read [X] of [Y] database files in full. Nothing more was found in what I read, which says nothing about the rest. This isn't a guarantee that your app is secure."
+- A partial check: "This was a partial check: [what couldn't be read, in a few words]. I read [X] of [Y] database files in full. Anything not listed above wasn't found in what I could read, which says nothing about what I couldn't. This isn't a guarantee that your app is secure."
 - Something found, not partial: "The other checks found nothing in what could be checked. This isn't a guarantee that your app is secure."
 - Nothing found, not partial: "Nothing was found in what could be checked. This isn't a guarantee that your app is secure." Use this one only when every database file was read in full.
 

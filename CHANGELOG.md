@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.7 (5 Dec 2026)
+
+- The partial-check sentence now says why the check was partial, and reads correctly when every file was read.
+
 ## 0.1.6 (26 Nov 2026)
 
 - The version line no longer says "(draft)".
