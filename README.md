@@ -122,6 +122,14 @@ Each finding says how sure the check is:
 
 On a big app, the check may read only part of your project. Look for "Read in full: X of Y" near the top. A clean result after a short look means little.
 
+## Example prompts
+
+The instructions are all it needs, but you can say what's on your mind under them. In Claude Code, type the same after `/open-door-check:run`.
+
+- **Before you publish:** `I'm about to publish. Check who can get into my app and its data.`
+- **After adding payments:** `I've just added payments. Can anyone see or change another person's orders?`
+- **After adding sign-in:** `People can now sign in. Check that each person sees only their own records.`
+
 ## When you need a second pair of eyes
 
 Some fixes could lock people out, or depend on how your product works: shared data, teams, roles, payment logic, or AI that takes actions. For those, the report says so instead of giving a fix prompt, and gives you one question to ask. Send an experienced developer the finding, its evidence and a link to this checklist, with that question.
@@ -154,7 +162,7 @@ It knows Supabase and Firebase in detail, and apps that call an AI model. If you
 
 ## Works with the other checks
 
-[Safety Net](https://github.com/discovery-to-delivery-katmoo/safety-net) checks that changes don't break what already works. [UX Check](https://github.com/discovery-to-delivery-katmoo/ux-check) checks that people can understand and use your app. [Open Door Check](https://github.com/discovery-to-delivery-katmoo/open-door-check) checks who can get into your app and its data. All three only read your project.
+[Safety Net Tests](https://github.com/discovery-to-delivery-katmoo/safety-net-tests) checks that changes don't break what already works. [UX Check](https://github.com/discovery-to-delivery-katmoo/ux-check) checks that people can understand and use your app. [Open Door Check](https://github.com/discovery-to-delivery-katmoo/open-door-check) checks who can get into your app and its data. All three only read your project.
 
 ## Part of Discovery to Delivery
 
@@ -170,6 +178,6 @@ The report may describe weak spots in your app. Please don't post screenshots of
 
 ## About
 
-Made by Kat Moore. Version 0.1.7, December 2026. See [CHANGELOG.md](CHANGELOG.md) for what changed.
+Made by Kat Moore. Version 0.1.8, December 2026. See [CHANGELOG.md](CHANGELOG.md) for what changed.
 
 You can use it for free on your own apps, and on apps you build or fix for clients, including as part of paid work. You can share and adapt it, with credit. What you can't do is sell it, or sell checks or reports made with it as your own product or service. Licence: [CC BY-NC 4.0](LICENSE), with this added permission from Kat Moore.

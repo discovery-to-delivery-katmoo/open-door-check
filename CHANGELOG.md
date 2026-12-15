@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.8 (15 Dec 2026)
+
+- README: example prompts to help you get started.
+- Safety Net is now called Safety Net Tests; links updated.
+
 ## 0.1.7 (5 Dec 2026)
 
 - The partial-check sentence now says why the check was partial, and reads correctly when every file was read.
